@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Zahra Azimi 👋
 
-<!--
-**Zahra2026c/Zahra2026c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Aspiring Software Developer  
+🤖 Interested in Artificial Intelligence and Machine Learning  
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🌱 Currently learning Python, AI, and Web Development
+- 🧠 Studying Data Structures and Algorithms
+- 💻 Building real-world software projects
+- 🎯 My goal is to become a professional software developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Tools
+- Python
+- Java
+- JavaScript
+- HTML & CSS
+- PHP
+- Git & GitHub
+
+### 📚 Currently Learning
+- Artificial Intelligence
+- Python Programming
+- Data Structures & Algorithms
+- Software Development
+
+### 📫 Connect with me
+GitHub: @Zahra2026c
